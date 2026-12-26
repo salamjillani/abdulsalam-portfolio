@@ -1,13 +1,16 @@
 import { motion } from "framer-motion";
 import { RiReactjsLine } from "react-icons/ri";
-import { SiMongodb, SiTailwindcss, SiMysql, SiFigma } from "react-icons/si";
+import { SiMongodb, SiTailwindcss, SiMysql, SiFigma, SiNextdotjs, SiNestjs, SiPostgresql } from "react-icons/si";
 import { FaNodeJs, FaGitAlt, FaHtml5, FaCss3Alt, FaJsSquare } from "react-icons/fa";
 
 const techs = [
   { Icon: RiReactjsLine, color: "text-cyan-500", name: "React" },
+  { Icon: SiNextdotjs, color: "text-neutral-900 dark:text-white", name: "Next.js" },
   { Icon: FaNodeJs, color: "text-green-600", name: "Node.js" },
+  { Icon: SiNestjs, color: "text-red-500", name: "NestJS" },
   { Icon: FaJsSquare, color: "text-yellow-500", name: "JavaScript" },
   { Icon: SiMongodb, color: "text-green-500", name: "MongoDB" },
+  { Icon: SiPostgresql, color: "text-blue-600", name: "PostgreSQL" },
   { Icon: SiTailwindcss, color: "text-cyan-400", name: "Tailwind CSS" },
   { Icon: FaHtml5, color: "text-orange-500", name: "HTML5" },
   { Icon: FaCss3Alt, color: "text-blue-500", name: "CSS3" },

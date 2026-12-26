@@ -1,10 +1,10 @@
 import { useState, useEffect, useCallback } from "react";
 import PropTypes from "prop-types";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink, Github, ChevronLeft, ChevronRight } from "lucide-react";
+import { ExternalLink, Github, ChevronLeft, ChevronRight, Sparkles, ScanText } from "lucide-react";
 import { PROJECTS } from "../constants";
 import { FaReact, FaNodeJs, FaCss3Alt, FaDatabase } from "react-icons/fa";
-import { SiExpress, SiSocketdotio, SiMongodb, SiTailwindcss, SiTensorflow, SiFramer, SiWebrtc, SiThreedotjs } from "react-icons/si";
+import { SiExpress, SiSocketdotio, SiMongodb, SiTailwindcss, SiTensorflow, SiFramer, SiWebrtc, SiThreedotjs, SiNextdotjs, SiHuggingface } from "react-icons/si";
 
 const TechIcon = ({ tech }) => {
   const cls = "w-3.5 h-3.5";
@@ -19,6 +19,10 @@ const TechIcon = ({ tech }) => {
     "Node.js": <FaNodeJs className={`${cls} text-green-600`} />,
     CSS: <FaCss3Alt className={`${cls} text-blue-500`} />,
     "Framer Motion": <SiFramer className={`${cls} text-purple-500`} />,
+    "Next.js": <SiNextdotjs className={`${cls} text-neutral-700 dark:text-neutral-300`} />,
+    "Hugging Face": <SiHuggingface className={`${cls} text-yellow-500`} />,
+    Groq: <Sparkles className={`${cls} text-orange-500`} />,
+    "Tesseract.js": <ScanText className={`${cls} text-blue-500`} />,
     "Three.js": <SiThreedotjs className={`${cls} text-neutral-700 dark:text-neutral-300`} />,
   };
   return (

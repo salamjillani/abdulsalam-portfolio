@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Services from "./components/Services";
 import About from "./components/About";
 import Technologies from "./components/Technologies";
 import Experience from "./components/Experience";
@@ -14,6 +15,7 @@ const App = () => {
     <div className="overflow-x-hidden bg-white dark:bg-neutral-950 text-neutral-800 dark:text-neutral-100 antialiased selection:bg-violet-100 selection:text-violet-900 dark:selection:bg-violet-900/40 dark:selection:text-violet-200">
       <Navbar />
       <Hero />
+      <Services />
       <About />
       <Technologies />
       <Experience />

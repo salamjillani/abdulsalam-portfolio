@@ -1,4 +1,57 @@
-export const ABOUT_TEXT = `Hello, this is Abdul Salam, a full-stack developer passionate about building complete, end-to-end web solutions. I specialize in creating dynamic user interfaces, scalable backend systems, robust APIs, and optimized databases. With over a year of professional experience, I bring full-stack expertise to deliver smooth and effective digital products. Currently, I’m exploring the field of data science and gradually diving deeper into AI and machine learning as I expand my skill set and interests. I'm also a Level 2 Seller on Fiverr, offering high-quality freelance services to clients worldwide.`;
+export const ABOUT_TEXT = `Hello, this is Abdul Salam, a full-stack developer passionate about building complete, end-to-end web solutions. I specialize in creating dynamic user interfaces, scalable backend systems, robust APIs, and optimized databases. With two years of professional experience, I bring full-stack expertise to deliver smooth and effective digital products. I also add AI and automation to websites and web apps, such as chat assistants, faster lead replies and connected CRMs. I work directly with businesses, or behind the scenes for agencies under their own brand. I'm also a Level 2 Seller on Fiverr, offering high-quality freelance services to clients worldwide.`;
+
+export const HERO = {
+  role: "Full-Stack Developer · AI & Automation",
+  tagline:
+    "I build web apps and AI automations for businesses, and for agencies under their own brand.",
+};
+
+export const HERO_STATS = [
+  { value: "2+", label: "Years Exp." },
+  { value: "20+", label: "Projects" },
+  { value: "112", label: "5★ Reviews" },
+];
+
+export const FIVERR = {
+  url: "https://www.fiverr.com/abdulsalam430",
+  linkLabel: "See all on Fiverr",
+  stats: [
+    { value: "117", label: "Reviews" },
+    { value: "4.9★", label: "Rating" },
+  ],
+};
+
+export const SERVICES_HEADING = {
+  eyebrow: "Services",
+  title: "What I can build for you",
+};
+
+export const SERVICES = [
+  {
+    icon: "chat",
+    title: "AI chat & lead replies",
+    description:
+      "Website assistants that answer visitors, ask the right questions and pass each lead to your team.",
+  },
+  {
+    icon: "workflow",
+    title: "Workflow automation",
+    description:
+      "Forms, CRMs, email and calendars connected, so follow-ups go out without copy and paste.",
+  },
+  {
+    icon: "agency",
+    title: "White-label for agencies",
+    description:
+      "I build to your brief and under your brand, while you keep the relationship with your client.",
+  },
+  {
+    icon: "code",
+    title: "Full-stack web apps",
+    description:
+      "React, Next.js and Node.js apps with dashboards, user accounts, payments and APIs.",
+  },
+];
 
 export const EXPERIENCES = [
    {
@@ -32,6 +85,15 @@ export const EXPERIENCES = [
 ];
 
 export const PROJECTS = [
+  {
+    title: "ResumeIQ RAG",
+    image: "/assets/projects/resumeiq.png",
+    description:
+      "An AI resume screener that scores and ranks candidates for a role, and answers plain-English questions about them. It finds the most relevant resumes first and writes answers only from those, so results stay tied to real candidate data.",
+    technologies: ["Next.js", "Groq", "Hugging Face", "Tesseract.js"],
+    github: "",
+    livedemo: "",
+  },
   {
     title: "Review Analytics Platform",
     image: "/assets/projects/reviewanalytics.png",

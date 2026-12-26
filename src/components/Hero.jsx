@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { DownloadIcon, ArrowRight } from "lucide-react";
+import { HERO, HERO_STATS } from "../constants";
 
 const profilePicture = "/pic.webp";
 
@@ -22,7 +23,7 @@ const Hero = () => {
                 transition={{ duration: 0.6, delay: 0.15 }}
                 className="text-sm font-semibold text-violet-600 dark:text-violet-400 uppercase tracking-widest"
               >
-                Full Stack Developer
+                {HERO.role}
               </motion.p>
 
               <motion.h1
@@ -36,6 +37,15 @@ const Hero = () => {
                   Abdul Salam
                 </span>
               </motion.h1>
+
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.35 }}
+                className="max-w-xl text-base lg:text-lg leading-relaxed text-neutral-600 dark:text-neutral-400"
+              >
+                {HERO.tagline}
+              </motion.p>
             </div>
 
             <motion.div
@@ -69,11 +79,7 @@ const Hero = () => {
               transition={{ duration: 0.8, delay: 0.65 }}
               className="flex gap-10 pt-2 border-t border-neutral-200 dark:border-neutral-800"
             >
-              {[
-                { value: "1+", label: "Years Exp." },
-                { value: "20+", label: "Projects" },
-                { value: "27+", label: "5★ Reviews" },
-              ].map((stat, i) => (
+              {HERO_STATS.map((stat, i) => (
                 <div key={i} className="pt-5">
                   <div className="text-2xl font-bold text-neutral-900 dark:text-white">{stat.value}</div>
                   <div className="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">{stat.label}</div>

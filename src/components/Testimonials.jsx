@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
 import PropTypes from "prop-types";
-import { Star, Quote } from "lucide-react";
+import { Star, Quote, ExternalLink } from "lucide-react";
+import { FIVERR } from "../constants";
 
 const testimonials = [
+  { name: "mike82839", location: "United States", rating: 5, text: "He can do whatever you need done and he can do it fast." },
   { name: "rolandaanwar7x7", location: "United States", rating: 5, text: "Abdul Salam truly impressed with his exceptional expertise in website development, delivering work that exceeded expectations with unmatched professionalism. Collaborating with him was a breeze thanks to his politeness and deep understanding. Highly recommended!" },
   { name: "guusesbir", location: "Netherlands", rating: 5, text: "Abdul Salam was the best coder for our platform! We recommend everyone to have a coder in their team like Abdul. Thank you brother!" },
   { name: "smithediron20", location: "Bulgaria", rating: 5, text: "Really talented dev. He is excellent at communication especially with how fast and responsive he is. If you're looking for the right developer for your project trust me you've come to the right place." },
@@ -89,12 +91,18 @@ const Testimonials = () => {
             <h2 className="text-4xl lg:text-5xl font-bold text-neutral-900 dark:text-white">
               What Clients Say
             </h2>
+            <a
+              href={FIVERR.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-4 text-sm font-medium text-neutral-600 dark:text-neutral-400 hover:text-violet-600 dark:hover:text-violet-400 transition-colors"
+            >
+              {FIVERR.linkLabel}
+              <ExternalLink className="w-4 h-4" />
+            </a>
           </div>
           <div className="flex gap-8 sm:gap-12 flex-shrink-0">
-            {[
-              { value: "27+", label: "Reviews" },
-              { value: "5.0★", label: "Rating" },
-            ].map((s, i) => (
+            {FIVERR.stats.map((s, i) => (
               <div key={i}>
                 <div className="text-2xl font-bold text-neutral-900 dark:text-white">{s.value}</div>
                 <div className="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">{s.label}</div>
@@ -105,18 +113,18 @@ const Testimonials = () => {
       </div>
 
       {/* Marquee */}
-      <div className="marquee-container space-y-4">
+      <div className="marquee-container relative space-y-4">
         <div className="flex gap-4 animate-marquee w-max">
           {[...row1, ...row1].map((t, i) => <TestimonialCard key={i} testimonial={t} />)}
         </div>
         <div className="flex gap-4 animate-marquee-reverse w-max">
           {[...row2, ...row2].map((t, i) => <TestimonialCard key={i} testimonial={t} />)}
         </div>
-      </div>
 
-      {/* Edge fades */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-white dark:from-neutral-950 to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-white dark:from-neutral-950 to-transparent" />
+        {/* Edge fades */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-white dark:from-neutral-950 to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-white dark:from-neutral-950 to-transparent" />
+      </div>
     </section>
   );
 };
