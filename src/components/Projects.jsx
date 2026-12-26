@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ExternalLink, Github, ChevronLeft, ChevronRight, Sparkles, ScanText } from "lucide-react";
 import { PROJECTS } from "../constants";
 import { FaReact, FaNodeJs, FaCss3Alt, FaDatabase } from "react-icons/fa";
-import { SiExpress, SiSocketdotio, SiMongodb, SiTailwindcss, SiTensorflow, SiFramer, SiWebrtc, SiThreedotjs, SiNextdotjs, SiHuggingface } from "react-icons/si";
+import { SiExpress, SiSocketdotio, SiMongodb, SiTailwindcss, SiTensorflow, SiFramer, SiWebrtc, SiThreedotjs, SiNextdotjs, SiHuggingface, SiFirebase, SiGooglegemini, SiCloudflare, SiStripe, SiOpenai, SiSupabase } from "react-icons/si";
 
 const TechIcon = ({ tech }) => {
   const cls = "w-3.5 h-3.5";
@@ -23,6 +23,12 @@ const TechIcon = ({ tech }) => {
     "Hugging Face": <SiHuggingface className={`${cls} text-yellow-500`} />,
     Groq: <Sparkles className={`${cls} text-orange-500`} />,
     "Tesseract.js": <ScanText className={`${cls} text-blue-500`} />,
+    Firebase: <SiFirebase className={`${cls} text-orange-500`} />,
+    Gemini: <SiGooglegemini className={`${cls} text-blue-500`} />,
+    Cloudflare: <SiCloudflare className={`${cls} text-orange-500`} />,
+    Stripe: <SiStripe className={`${cls} text-violet-500`} />,
+    OpenAI: <SiOpenai className={`${cls} text-neutral-700 dark:text-neutral-300`} />,
+    Supabase: <SiSupabase className={`${cls} text-green-500`} />,
     "Three.js": <SiThreedotjs className={`${cls} text-neutral-700 dark:text-neutral-300`} />,
   };
   return (

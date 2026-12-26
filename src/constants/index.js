@@ -86,11 +86,38 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
+    title: "CallitDNS",
+    image: "/assets/projects/callitdns.jpg",
+    description:
+      "A DNS platform with an AI assistant called Dotty. Users type what they want in plain English, such as setting up Google email, and Dotty turns it into DNS changes. It also includes domain health scans, Stripe subscriptions and a support system.",
+    technologies: ["React", "Firebase", "Gemini", "Cloudflare", "Stripe"],
+    github: "",
+    livedemo: "https://callitdns.com",
+  },
+  {
+    title: "ThisBanana",
+    image: "/assets/projects/thisbanana.jpg",
+    description:
+      "An AI product that shows businesses how AI tools talk about their brand. It scans a website, compares it with a competitor and writes blog content to improve visibility. Built with paid plans, scheduled scans and an admin dashboard.",
+    technologies: ["React", "Node.js", "OpenAI", "Supabase", "Stripe"],
+    github: "",
+    livedemo: "",
+  },
+  {
     title: "ResumeIQ RAG",
     image: "/assets/projects/resumeiq.png",
     description:
       "An AI resume screener that scores and ranks candidates for a role, and answers plain-English questions about them. It finds the most relevant resumes first and writes answers only from those, so results stay tied to real candidate data.",
     technologies: ["Next.js", "Groq", "Hugging Face", "Tesseract.js"],
+    github: "",
+    livedemo: "",
+  },
+  {
+    title: "Listenn",
+    image: "/assets/projects/listenn.jpg",
+    description:
+      "A marketplace where artists pay to have their songs reviewed by playlist curators, who earn for each review. It has separate dashboards for artists, curators and admins, with Stripe payments, referral rewards and automatic emails.",
+    technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe"],
     github: "",
     livedemo: "",
   },
@@ -102,34 +129,6 @@ export const PROJECTS = [
       technologies: ["React", "Express.js", "Socket.io", "MongoDB", "Tailwind"],
     github: "https://github.com/salamjillani/review-analytics",
   },
-  {
-    title: "Squid Game",
-    image: "/assets/projects/squidgame.jpg",
-    description:
-      "Squid Game is a web-based game that uses modern web technologies to create an interactive and visually appealing experience. The game involves players trying to reach the finish line without being detected during the 'Red Light' phases.",
-    technologies: ["React", "Three.js", "Tailwind"],
-    github: "https://github.com/salamjillani/squidgame",
-    livedemo: "https://salamsquidgame.vercel.app/",
-  },
-  {
-    title: "SalamChat",
-    image: "/assets/projects/project-3.jpg",
-    description:
-      "Real-time chat application using Socket.io for seamless communication between users. The application includes user authentication, ensuring secure access, and features such as live updates and chat room functionality for real-time message delivery and synchronization. It provides a smooth and interactive user experience, demonstrating expertise in real-time data handling",
-    technologies: ["React", "Express.js", "Socket.io", "MongoDB", "Tailwind"],
-    github: "https://github.com/salamjillani/salamchat-chatapp",
-    livedemo: "https://salamchat.vercel.app/",
-  },
-  {
-    title: "Object Detection-TensorFlow.js",
-    image: "/assets/projects/project-1.png",
-    description:
-      "An object detection app using React.js and TensorFlow.js, enabling image identification with object names and confidence levels.",
-    technologies: ["React", "Tensorflow.js", "Tailwind"],
-    github: "https://github.com/salamjillani/objectdetection-tensorflowjs",
-    livedemo: "",
-  },
-
   {
     title: "PeerConnect",
     image: "/assets/projects/project-2.jpg",
@@ -156,6 +155,24 @@ export const PROJECTS = [
     livedemo: "https://shopville.vercel.app/",
   },
   {
+    title: "Object Detection-TensorFlow.js",
+    image: "/assets/projects/project-1.png",
+    description:
+      "An object detection app using React.js and TensorFlow.js, enabling image identification with object names and confidence levels.",
+    technologies: ["React", "Tensorflow.js", "Tailwind"],
+    github: "https://github.com/salamjillani/objectdetection-tensorflowjs",
+    livedemo: "",
+  },
+  {
+    title: "SalamChat",
+    image: "/assets/projects/project-3.jpg",
+    description:
+      "Real-time chat application using Socket.io for seamless communication between users. The application includes user authentication, ensuring secure access, and features such as live updates and chat room functionality for real-time message delivery and synchronization. It provides a smooth and interactive user experience, demonstrating expertise in real-time data handling",
+    technologies: ["React", "Express.js", "Socket.io", "MongoDB", "Tailwind"],
+    github: "https://github.com/salamjillani/salamchat-chatapp",
+    livedemo: "https://salamchat.vercel.app/",
+  },
+  {
     title: "Saucy Spicy",
     image: "/assets/projects/project-10.jpg",
     description:
@@ -172,6 +189,15 @@ export const PROJECTS = [
     technologies: ["React", "Tailwind", "Framer Motion"],
     github: "https://github.com/salamjillani/galaxium",
     livedemo: "https://galaxium.vercel.app/",
+  },
+  {
+    title: "Squid Game",
+    image: "/assets/projects/squidgame.jpg",
+    description:
+      "Squid Game is a web-based game that uses modern web technologies to create an interactive and visually appealing experience. The game involves players trying to reach the finish line without being detected during the 'Red Light' phases.",
+    technologies: ["React", "Three.js", "Tailwind"],
+    github: "https://github.com/salamjillani/squidgame",
+    livedemo: "https://salamsquidgame.vercel.app/",
   },
 ];
 
