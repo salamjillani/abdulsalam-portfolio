@@ -55,20 +55,20 @@ const Hero = () => {
               className="flex flex-col sm:flex-row gap-4"
             >
               <a
-                href="/Abdul Salam-CV.pdf"
-                download
-                className="group inline-flex items-center justify-center gap-2 px-7 py-3 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 font-semibold rounded-lg hover:bg-neutral-700 dark:hover:bg-neutral-100 transition-all duration-200 shadow-sm"
-              >
-                <DownloadIcon className="w-4 h-4" />
-                Download CV
-              </a>
-
-              <a
                 href="#contact"
-                className="group inline-flex items-center justify-center gap-2 px-7 py-3 border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 font-semibold rounded-lg hover:border-neutral-900 dark:hover:border-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-all duration-200"
+                className="group inline-flex items-center justify-center gap-2 px-7 py-3 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 font-semibold rounded-lg hover:bg-neutral-700 dark:hover:bg-neutral-100 transition-all duration-200 shadow-sm"
               >
                 Let&apos;s Talk
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+              </a>
+
+              <a
+                href="/Abdul Salam-CV.pdf"
+                download
+                className="group inline-flex items-center justify-center gap-2 px-7 py-3 border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 font-semibold rounded-lg hover:border-neutral-900 dark:hover:border-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-all duration-200"
+              >
+                <DownloadIcon className="w-4 h-4" />
+                Download CV
               </a>
             </motion.div>
 

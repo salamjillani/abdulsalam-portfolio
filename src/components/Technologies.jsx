@@ -34,7 +34,7 @@ const FloatingIcon = ({ tech, delay }) => (
       transition={{ duration: 2.8 + delay, repeat: Infinity, ease: "easeInOut" }}
     >
       {tech.type === "image" ? (
-        <img src={tech.src} alt={tech.name} className="w-9 h-9 object-contain" />
+        <img src={tech.src} alt={tech.name} className="w-9 h-9 object-contain dark:invert" />
       ) : (
         <tech.Icon className={`text-4xl ${tech.color}`} />
       )}

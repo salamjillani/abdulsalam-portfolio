@@ -1,4 +1,4 @@
-export const ABOUT_TEXT = `Hello, this is Abdul Salam, a full-stack developer passionate about building complete, end-to-end web solutions. I specialize in creating dynamic user interfaces, scalable backend systems, robust APIs, and optimized databases. With two years of professional experience, I bring full-stack expertise to deliver smooth and effective digital products. I also add AI and automation to websites and web apps, such as chat assistants, faster lead replies and connected CRMs. I work directly with businesses, or behind the scenes for agencies under their own brand. I'm also a Level 2 Seller on Fiverr, offering high-quality freelance services to clients worldwide.`;
+export const ABOUT_TEXT = `I'm Abdul Salam, a full-stack developer from Karachi. I build web apps from the first screen to the database, and add AI where it saves people time, such as chat assistants, faster lead replies and connected CRMs. I work directly with businesses, or behind the scenes for agencies under their own brand. I'm also a Level 2 Seller on Fiverr, with clients in the US, UK and Europe.`;
 
 export const HERO = {
   role: "Full-Stack Developer · AI & Automation",
