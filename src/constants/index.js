@@ -86,6 +86,15 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
+    title: "AI Lead Reply",
+    image: "/assets/projects/aileadreply.jpg",
+    description:
+      "An AI assistant for service businesses, shown on a made-up plumbing company's website. It answers customers straight away in their own language, asks for the missing details and shows the owner a finished lead beside the chat.",
+    technologies: ["Next.js", "React", "Groq", "Tailwind"],
+    github: "",
+    livedemo: "https://ai-lead-reply-gamma.vercel.app",
+  },
+  {
     title: "CallitDNS",
     image: "/assets/projects/callitdns.jpg",
     description:
