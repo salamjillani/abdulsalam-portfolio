@@ -30,10 +30,10 @@ const Hero = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.25 }}
-                className="text-5xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-neutral-900 dark:text-white"
+                className="text-4xl min-[360px]:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.05] tracking-tight text-neutral-900 dark:text-white"
               >
                 <span className="block mb-2">Hi, I&apos;m</span>
-                <span className="bg-gradient-to-r from-violet-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent animate-gradient">
+                <span className="whitespace-nowrap bg-gradient-to-r from-violet-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent animate-gradient">
                   Abdul Salam
                 </span>
               </motion.h1>
